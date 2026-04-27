@@ -1,0 +1,48 @@
+[
+  {
+    "category": "HR",
+    "items": [
+      { "q": "Tell me about yourself.", "a": "Use a 60–90 second summary: present role/skills, 1–2 achievements, and why this role." },
+      { "q": "What are your strengths?", "a": "Pick 2 strengths relevant to the job and back them with a quick example." },
+      { "q": "What is your weakness?", "a": "Choose a real but non-critical weakness, explain improvement steps, and progress." },
+      { "q": "Why do you want this job?", "a": "Connect your skills to the role, and show interest in the company’s work." },
+      { "q": "Where do you see yourself in 2 years?", "a": "Show growth in the same direction: skill depth, ownership, and impact." }
+    ]
+  },
+  {
+    "category": "IT Jobs",
+    "items": [
+      { "q": "Explain REST APIs.", "a": "REST uses HTTP methods with resources; focus on statelessness, status codes, and JSON payloads." },
+      { "q": "What is Git and how do you use it?", "a": "Version control. Mention branches, commits, PRs, and resolving conflicts." },
+      { "q": "How do you debug a bug?", "a": "Reproduce, isolate, use logs/devtools, write minimal test, fix, and verify." },
+      { "q": "What is responsive design?", "a": "Layouts that adapt to screen sizes using fluid grids, media queries, and flexible components." },
+      { "q": "Explain state management in React.", "a": "Local state, lifting state up, context for shared state, and libraries when needed." }
+    ]
+  },
+  {
+    "category": "Sales Jobs",
+    "items": [
+      { "q": "How do you handle rejection?", "a": "Stay calm, learn objections, improve pitch, and keep activity high." },
+      { "q": "How do you convince a customer?", "a": "Ask questions, identify pain, match benefits, provide proof, close with next step." },
+      { "q": "Describe your sales process.", "a": "Prospect → qualify → pitch → handle objections → close → follow-up." },
+      { "q": "How do you meet targets?", "a": "Break target into daily activities: calls, meetings, pipeline management." }
+    ]
+  },
+  {
+    "category": "Customer Service",
+    "items": [
+      { "q": "How do you deal with an angry customer?", "a": "Listen, empathize, apologize, clarify, solve, and confirm satisfaction." },
+      { "q": "What is good communication?", "a": "Clear, polite, concise, and confirming understanding." },
+      { "q": "How do you prioritize tickets?", "a": "By severity, SLA, customer impact, and urgency." }
+    ]
+  },
+  {
+    "category": "Freshers",
+    "items": [
+      { "q": "Why should we hire you with no experience?", "a": "Highlight projects, learning speed, discipline, and willingness to work hard." },
+      { "q": "Describe a project you built.", "a": "Explain goal, tools used, challenges, and what you learned." },
+      { "q": "How do you learn new skills?", "a": "Mention roadmap, practice, feedback, and consistency." }
+    ]
+  }
+]
+
